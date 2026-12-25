@@ -1,0 +1,6 @@
+{
+  "name": "Find Your Peace",
+  "description": "Ruang audio yang tenang, gratis, dan ramah mata untuk membantu menenangkan diri serta kembali tidur setelah mimpi buruk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
